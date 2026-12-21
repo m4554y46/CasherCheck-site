@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/CasherCheck-site/sw.js', { scope: '/CasherCheck-site/' })})}
