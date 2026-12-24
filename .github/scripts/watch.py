@@ -32,6 +32,9 @@ ENTRIES = [
     ('nik', 'text', 'https://kasjroet.nik.nl/nl'),
     ('kosherwien', 'text', 'https://kosherwien.com/'),
     ('shomre', 'text', 'https://www.shomre-hadas.be/'),
+    ('consistoire-produits', 'bytes', 'https://www.consistoire.org/pdf/Produits2026-2027.pdf'),
+    ('consistoire-poissons', 'bytes', 'https://www.consistoire.org/pdf/Poissons_Autorises_avec_photos5785.pdf'),
+    ('consistoire-telechargements', 'text', 'https://www.consistoire.org/telechargements/'),
 ]
 
 
