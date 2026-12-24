@@ -1,0 +1,65 @@
+{
+ "checkedAt": "2026-12-24T22:02:56Z",
+ "entries": {
+  "manchester-api": {
+   "hash": "ba77cf8b2bdfee68",
+   "checkedAt": "2026-12-24T22:02:56Z",
+   "changedAt": null
+  },
+  "rabbanut-ckan": {
+   "hash": "6b48866d57c0b05c",
+   "checkedAt": "2026-12-24T22:02:56Z",
+   "changedAt": null
+  },
+  "klbd-search": {
+   "hash": "6094845bde0cd284",
+   "checkedAt": "2026-12-24T22:02:56Z",
+   "changedAt": null
+  },
+  "jfst-pdf": {
+   "hash": "0aea325a0fbad08b",
+   "checkedAt": "2026-12-24T22:02:56Z",
+   "changedAt": null
+  },
+  "panama-produits": {
+   "hash": "count:1690",
+   "checkedAt": "2026-12-24T22:02:56Z",
+   "changedAt": null
+  },
+  "kmd-listas": {
+   "hash": "555b76451a8d7438",
+   "checkedAt": "2026-12-24T22:02:56Z",
+   "changedAt": null
+  },
+  "denet-price": {
+   "hash": "741dc6a34504b60f",
+   "checkedAt": "2026-12-24T22:02:56Z",
+   "changedAt": null
+  },
+  "stark-listings": {
+   "hash": "count:5593",
+   "checkedAt": "2026-12-24T22:02:56Z",
+   "changedAt": null
+  },
+  "ord-liste": {
+   "hash": "count:16",
+   "checkedAt": "2026-12-24T22:02:56Z",
+   "changedAt": null
+  },
+  "nik": {
+   "hash": "ffa1ecb0eea78eda",
+   "checkedAt": "2026-12-24T22:02:56Z",
+   "changedAt": null
+  },
+  "kosherwien": {
+   "hash": "443cbbef010e5539",
+   "checkedAt": "2026-12-24T22:02:56Z",
+   "changedAt": null
+  },
+  "shomre": {
+   "hash": "1de507a18afaa5b9",
+   "checkedAt": "2026-12-24T22:02:56Z",
+   "changedAt": null
+  }
+ }
+}
