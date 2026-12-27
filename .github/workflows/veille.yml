@@ -11,6 +11,7 @@ on:
 
 permissions:
   contents: write
+  issues: write
 
 jobs:
   watch:
@@ -32,4 +33,14 @@ jobs:
           else
             git commit -m "Veille hebdomadaire des sources"
             git push
+          fi
+      - name: Alerte si une source a changé
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          CHANGED=$(python -c "import json;d=json.load(open('sourceWatch.json'));print(','.join(d.get('changed') or []))")
+          if [ -n "$CHANGED" ]; then
+            gh issue create --title "Veille hebdomadaire : source(s) modifiée(s) — $CHANGED" --body "La veille automatique détecte un changement sur : $CHANGED. Voir sourceWatch.json (racine du dépôt) pour la date de contrôle. Action : relancer la chaîne d'intégration de la ou des listes concernées (parseurs, traductions, normalisation, tampon), republier — la veille repassera au vert au passage suivant."
+          else
+            echo "Aucune source modifiée."
           fi

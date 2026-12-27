@@ -43,6 +43,16 @@ def fetch(url):
     return urllib.request.urlopen(req, timeout=40).read()
 
 
+def fetch_retry(url):
+    """Un essai + un réessai après 3 s (transitoires réseau) — sinon l'exception remonte
+    et l'ancienne empreinte est conservée (aucun faux « changé »)."""
+    try:
+        return fetch(url)
+    except Exception:
+        time.sleep(3)
+        return fetch(url)
+
+
 def fingerprint(kind, raw):
     if kind == 'bytes':
         return hashlib.sha256(raw).hexdigest()[:16]
@@ -78,7 +88,7 @@ def main():
     new_entries = {}
     for sid, kind, url in ENTRIES:
         try:
-            fp = fingerprint(kind, fetch(url))
+            fp = fingerprint(kind, fetch_retry(url))
             status = 'nouveau'
             if sid in prev:
                 if prev[sid].get('hash') == fp:
